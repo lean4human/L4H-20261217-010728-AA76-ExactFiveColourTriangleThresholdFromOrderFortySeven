@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010728-AA76-ExactFiveColourTriangleThresholdFromOrderFortySeven",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7e3052ecfe5c07cd8493671dce12d1aec79b4a8b376c23575884fcd310b61f19",
+      "source": {
+        "revision": "4b87e17716a98d8e1169ea5d8ae9e35948878da3",
+        "path": "README.md",
+        "sha256": "3148ab225aa627e5b928805e5f13c471421fd10056857b742c72c54b28c6063e",
+        "authors": [
+          "Prabhav Agrawal"
+        ],
+        "locator": "Palomar registration PALOMAR-2026-11-28-000008 version 1 and the registered Solution.lean lines 9–14, Erdos1011.Five.sharp_triangle_threshold.",
+        "prior_credit": "Kitamura proved the formula for orders at least eighty. Agrawal extends it down to order forty-seven. The cited Palomar registration records the external verification of this extension."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n\\ge 47$,\n$$f_5(n)=\\left\\lfloor\\frac{(n-6)^2}{4}\\right\\rfloor+6.$$\nThe corresponding maximum triangle-free edge count is one less. This is Agrawal’s extension of Kitamura’s formula for $n\\ge 80$.",
+          "title": "Exact triangle-forcing threshold for chromatic number at least five from order forty-seven",
+          "value": "Record the exact five-colour formula throughout the proved large-order range and make sharpness part of the target."
+        },
+        "zh": {
+          "statement": "对每个 $n\\ge 47$，\n$$f_5(n)=\\left\\lfloor\\frac{(n-6)^2}{4}\\right\\rfloor+6.$$\n对应无三角形图类的最大边数比阈值少一。Agrawal 将 Kitamura 从 $n\\ge 80$ 起的公式扩展到这一范围。",
+          "title": "色数至少为五时从四十七阶起的精确三角形阈值",
+          "value": "固定已证大阶数范围内的五色精确阈值，并把达到界的要求写入目标。"
+        }
+      }
+    }
+  }
 }
